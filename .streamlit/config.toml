@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#326DE6"
+backgroundColor = "#081326"
+secondaryBackgroundColor = "#192E4B"
+textColor = "#F0F6FF"
+borderColor = "#314967"
+baseRadius = "0.8rem"
+font = "sans serif"
+showWidgetBorder = true
